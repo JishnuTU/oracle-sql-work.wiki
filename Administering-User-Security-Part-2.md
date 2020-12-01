@@ -9,14 +9,14 @@ A user can have access to several roles, and several users can be assigned the s
 
 Roles are typlically  created for database application.
 
-![2ef5abca5a19b896368fa6819a0634a1.png](../_resources/8a303548df004d64a94540f0a2335dd4.png)
+![2ef5abca5a19b896368fa6819a0634a1.png](./_resources/8a303548df004d64a94540f0a2335dd4.png)
 
 ## Creating and Granting Privileges to a Role
 
 - Create a Role
 `CREATE ROLE manager;`
 
-- Grant privileges to arole
+- Grant privileges to a role
 `GRANT create table, create view TO manager;`
 
 - Grant a Role to a users
